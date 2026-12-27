@@ -1,0 +1,71 @@
+{
+  "population": 180,
+  "synthetic_clean": 60,
+  "synthetic_nonclean": 120,
+  "scenarios": {
+    "clean": {
+      "n": 60,
+      "hold_full": 0,
+      "hold_hash_only": 0,
+      "hold_without_witness": 0
+    },
+    "payload_changed": {
+      "n": 15,
+      "hold_full": 15,
+      "hold_hash_only": 15,
+      "hold_without_witness": 15
+    },
+    "event_changed": {
+      "n": 15,
+      "hold_full": 15,
+      "hold_hash_only": 15,
+      "hold_without_witness": 15
+    },
+    "tail_removed": {
+      "n": 15,
+      "hold_full": 15,
+      "hold_hash_only": 0,
+      "hold_without_witness": 0
+    },
+    "history_rewritten": {
+      "n": 15,
+      "hold_full": 15,
+      "hold_hash_only": 0,
+      "hold_without_witness": 0
+    },
+    "checkpoint_swapped": {
+      "n": 15,
+      "hold_full": 15,
+      "hold_hash_only": 0,
+      "hold_without_witness": 0
+    },
+    "checkpoint_missing": {
+      "n": 15,
+      "hold_full": 15,
+      "hold_hash_only": 0,
+      "hold_without_witness": 0
+    },
+    "signed_time_conflict": {
+      "n": 15,
+      "hold_full": 15,
+      "hold_hash_only": 0,
+      "hold_without_witness": 15
+    },
+    "signed_holder_conflict": {
+      "n": 15,
+      "hold_full": 15,
+      "hold_hash_only": 0,
+      "hold_without_witness": 15
+    }
+  },
+  "holds": {
+    "hold_full": 120,
+    "hold_hash_only": 30,
+    "hold_without_witness": 60
+  },
+  "clean_holds": {
+    "hold_full": 0,
+    "hold_hash_only": 0,
+    "hold_without_witness": 0
+  }
+}
